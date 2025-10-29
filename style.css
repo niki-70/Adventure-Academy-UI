@@ -1,0 +1,522 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins',sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    padding-top: 20px;
+    background-color: rgb(128, 145, 160);
+}
+
+.navigation{
+    padding: 20px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.logo img{
+    width: 200px; 
+}
+
+.services a{
+    color: white;
+    margin: 20px;
+}
+
+.contact{
+    margin:0 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+}
+
+.main {
+    padding-top: 30px;
+    text-align: center;
+    
+}
+
+.content h2{
+    font-size: 30px;
+}
+.content h1{
+    margin: 10px 0;
+    letter-spacing: 2px;
+    
+}
+
+.button{
+    padding: 10px 5px;
+    margin: 15px 0;
+    border: none; 
+    border-radius: 10px;
+    background-color: darkblue;
+    color: white;
+}
+
+.card-container{
+    margin: 40px;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+
+}
+
+.card1{
+    border-radius: 30px;
+    background-color: darkgoldenrod;
+    width: 250px;
+    height: 250px;
+    margin-top: 60px;
+}
+.card2{
+    border-radius: 30px;
+    background-color: lavender;
+    width: 250px;
+    height: 250px;
+}
+.card3{
+    border-radius: 30px;
+    background-color: teal;
+    width: 250px;
+    height: 250px;
+    margin-top: 60px;
+}
+
+.card1 img{
+    width: 300px;
+    position:relative;
+    top: -50px;
+    right: 20px
+
+}
+
+.card2 img{
+    width: 300px;
+    position:relative;
+    top: -40px;
+    right: 20px
+
+}
+
+.card3 img{
+    width: 300px;
+    position:relative;
+    top:-50px;
+    right: 20px;
+
+}
+.section1{
+    margin: 50px 50px 0 50px;
+    display: grid;
+    place-items: center;
+}
+.experience-section{
+    border-radius: 25px;
+    background-color: plum;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    margin-top:50px;
+
+}
+.line{
+    width: 2px;
+    height: 50px;
+    background-color: white;
+}
+.stat-box{
+    padding: 20px;
+    color: white;
+}
+
+.stat-number {
+    font-size: 28px;
+}
+
+.stat-title{
+    font-size: 12px;
+}
+
+.cards-section{
+    background-color: white;
+    border-radius: 30px 30px 0 0 ;
+    margin: 50px 50px 0 50px;
+    padding: 20px;
+    display: grid;
+}
+
+.para{
+    padding: 20px 0;
+}
+.plus{
+    font-size: 50px;
+}
+.cards h2{
+    margin: 0 20px;
+}
+
+.cards p{
+    margin: 0 20px;
+}
+
+
+.section2 {
+    margin: 50px 20px;
+    display: grid;
+    grid-template-columns: 30% 5% 30% 5% 30%;
+    place-items: center;
+    height: 440px;
+}
+
+.card h4{
+    margin:0 20px;
+}
+
+.card5{
+    height: 100%s;
+    border-radius: 20px;
+    background-color: orangered;
+}
+.card6{
+    height: 100%;
+    border-radius: 20px;
+    background-color: teal;
+}
+
+.card7{
+    height: 100%;
+    border-radius: 20px;
+    background-color: plum;
+}
+.heading{
+    padding: 30px;
+}
+
+.points{
+    font-size: 12px;
+    margin: 0px 40px;
+}
+.points li{
+    margin: 20px 0px;
+}
+
+.guarantee{
+    background-color: skyblue;
+    display: flex;
+    justify-content: space-around;
+ 
+}
+.portfolio{
+    padding: 0 50px;
+    margin-top: 40px;
+}
+.stamp img{
+    width: 200px;
+}
+.hero{
+    margin: 0 50px;
+}
+.templates{
+    background-color: white;
+    margin: 30px 50px;
+    border-radius: 30px;
+    padding: 20px 50px 20px 20px;
+   
+}
+.head{
+   text-align: center;
+   padding-right:50px ;
+}
+
+.about-us{
+    margin-right: 50px;
+}
+.hero1{
+    margin: 40px;
+    padding-right: 50px;
+}
+
+.hero1 h4{
+    margin-bottom: 10px;
+}
+
+.hero1 p{
+    font-size: 14px;
+    padding-right: 50px;
+}
+
+.box{
+    background-color: skyblue;
+    padding: 20px ;
+    border-radius: 30px;
+    margin: auto;
+    width: 600px;
+}
+
+.boxes{
+    margin: 0 50px;
+}
+
+.our-work{
+    margin: 30px 50px ;
+    background-color: white;
+    border-radius: 30px;
+    padding: 20px 50px 20px 20px;
+}
+.our-work h1{
+    text-align: center;
+} 
+
+.our-vision{
+    margin: 30px;
+}
+
+.our-competitors{
+    margin: 30px;
+}
+
+.list li{
+    list-style-type: circle;
+    margin: 0 40px;
+}
+
+.footer{
+    margin-bottom: 30px ;
+    background-color: orangered;
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.click-button button{
+    padding: 20px 30px;
+    color: orangered;
+    background-color: skyblue;
+    border: none;
+    border-radius: 17px;
+    font-size: 20px;
+}
+
+.mainDiv {
+    display: grid;
+    place-items: center;
+}
+
+.form-section{
+    width: 900px;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    margin: 30px;
+    padding:  0 0px 0px 50px ;
+    background-color: white;
+    border-radius: 20px;
+    align-items: center;
+}
+
+.form-side-left{
+    padding: 0 20px;
+   
+}
+.form{
+    margin: 0 50px;
+}
+.form1 input{
+    background-color: gray;
+    border: none;
+    border-radius: 10px;
+    padding: 7px;
+    width: 100%;
+    
+}
+
+.form1 select{
+    background-color: gray;
+    border: none;
+    border-radius: 10px;
+    padding: 7px;
+    width: 100%;
+}
+
+.btn{
+    background-color: orangered;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+}
+
+.upper-side{
+    background-color: orangered;
+    color: white;
+    padding: 50px;
+    border-radius: 0 0 30px 0;
+}
+
+.img{
+    display: flex;
+    float: right;
+    width: 300px;
+    margin-right: 40px;
+}
+
+.smart-work{
+    padding: 50px 50px 0px 20px;
+    display: grid;
+    grid-template-columns: 80% 20%;
+
+}
+
+
+
+.work-in-leftside{
+    margin-right: 50px;
+    background-color: white;
+    margin-right: 30px;
+    border-radius: 30px;
+    padding:50px 50px 40px 30px ;
+}
+
+.text-block{
+    margin: 50px 0 50px 0;
+}
+
+.text-block h2{
+    font-size: 50px;
+}
+
+.text-block p{
+    margin-top: 30px;
+    font-size: 25px;
+}
+.section-heading{
+   display: grid;
+   grid-template-columns: 80% 20%;;
+   
+}
+.work-in-rightside{
+    background-color: green;
+    border-radius: 30px;
+    padding: 40px 20px;
+}
+
+.work-in-rightside h2{
+    font-size: 40px;
+}
+
+.features-list li{
+    list-style: none;
+    list-style-type: circle;
+    margin: 30px;
+}
+
+.img-block img{
+    width: 100%;
+}
+
+.sub-heading{
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+.form-section2{
+    background-color: white;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    border-radius: 40px;
+    width: 900px;
+    margin: 40px auto;
+}
+
+.form-sec-left-side h2{
+    display:flex;
+    align-items: center;
+    padding-right: 20px 5px;
+
+}
+.head{
+    background-color: blueviolet;
+    color: white;
+    padding: 40px 0;
+    margin-right: 50px;
+    display:flex;
+    align-items: center;
+    border-radius: 30px 0 30px 0;
+
+}
+
+.candidate-img{
+    width: 100%;  
+}
+
+.candidate-img img{
+    width: 280px;
+}
+
+.form-sec-right-side{
+    margin-top: 40px;
+    width: 100%;
+}
+
+.form2 {
+    width: 100%;  
+    padding: 20px;  
+}
+.form2 input{
+     background-color: grey;
+     border-radius: 10px;
+     border: none;
+     padding: 10px ;
+     width: 100%;
+}
+
+.form2 textarea{
+     background-color: grey;
+     border-radius: 10px;
+     border: none;
+     padding: 10px;
+     width: 100%;
+}
+
+.submit{
+    background-color: rgb(75, 75, 196);
+    padding: 5px 35px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+
+}
+.traits-section{
+    background-color: rgb(50, 228, 169);
+    color: white;
+    padding: 30px 0 50px 20px ;
+    margin: 50px;
+    border-radius: 30px;
+    width: 1000px;
+    margin: auto;
+}
+
+.traits-heading{
+    margin: 50px 0;
+
+}
+
+.traits-list li{
+    list-style: none;
+    margin: 5px 0;
+}
+
+.footer-text {
+    font-size: 20px;
+    margin: 20px;
+    text-align: center;
+}
+
+.footer-text h3 i{
+    color: orangered;
+}
